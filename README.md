@@ -73,4 +73,4 @@ I don't use AI to generate code snippets — I integrate it into the full develo
 
 ---
 
-## 📍 Charlotte, NC · Open to Remote
+## 📍 Charlotte, NC · Open to Remote or Relocation
